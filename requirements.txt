@@ -1,0 +1,14 @@
+pandas==2.2.3
+numpy==1.26.4
+pydantic==1.10.21
+faker==35.0.0
+faker-commerce==1.0.4
+scikit-learn==1.6.1
+gensim==4.3.3
+pydeequ==1.1.1
+pyspark==3.3.0
+matplotlib==3.9.4
+seaborn==0.13.2
+chardet==5.2.0
+langdetect==1.0.9
+spacy==3.5.0
